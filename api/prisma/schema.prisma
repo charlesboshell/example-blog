@@ -11,6 +11,23 @@ generator photonjs {
 // Define your own models here and run yarn db:save to create
 // migrations for them.
 
+model Post {
+  id Int @id
+  title String
+  slug String
+  author String
+  body String
+  image String?
+  tags Tag[]
+  postedAt DateTime @default(now())
+}
+
+model Tag {
+  id Int @id
+  name String
+  posts Post[]
+}
+
 model User {
   id Int @id
   name String?
