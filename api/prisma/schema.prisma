@@ -19,7 +19,7 @@ model Post {
   body String
   image String?
   tags Tag[]
-  postedAt DateTime
+  postedAt DateTime?
 }
 
 model Tag {
