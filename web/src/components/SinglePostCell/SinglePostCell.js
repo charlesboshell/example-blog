@@ -18,11 +18,6 @@ export const query = gql`
   }
 `
 
-// export const parseData = (data) => {
-//   console.info(data)
-//   return data
-// }
-
 export const Loader = () => <div>Loading...</div>
 
 const SinglePost = ({ post = {} }) => {
